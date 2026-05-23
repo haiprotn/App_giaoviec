@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "BuildManager",
+    "slug": "build-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1e3a5f"
+    },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.buildmanager.app" },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1e3a5f"
+      },
+      "package": "com.buildmanager.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "Cần quyền vị trí để chấm công GPS."
+      }],
+      ["expo-image-picker", {
+        "photosPermission": "Cần quyền truy cập ảnh."
+      }]
+    ],
+    "scheme": "buildmanager"
+  }
+}

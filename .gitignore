@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Env
+.env
+*.env.local
+
+# Uploads
+backend/uploads/
+uploads/
+
+# DB
+*.sqlite3
+
+# Node
+node_modules/
+.expo/
+dist/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+pgdata/
+redisdata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+prompt.txt
